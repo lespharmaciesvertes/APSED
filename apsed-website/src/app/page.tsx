@@ -212,7 +212,7 @@ export default async function HomePage() {
                 Soutenez la délégation djiboutienne pour ce rendez-vous international du sport corporatif.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
-                <Link href="/antalya-2026" className="btn bg-white text-ink hover:bg-white/90">Découvrir le projet</Link>
+                <Link href="/evenements" className="btn bg-white text-ink hover:bg-white/90">Découvrir le projet</Link>
                 <Link href="/rejoindre" className="btn border border-white/40 text-white hover:bg-white/10">Soutenir l&apos;APSED</Link>
               </div>
             </div>
