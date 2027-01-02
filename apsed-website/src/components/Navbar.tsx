@@ -11,7 +11,6 @@ const aboutLinks = [
   { href: '/membres', label: 'Nos membres', desc: 'Les adhérents de l’association' },
   { href: '/sport-corporatif', label: 'Sport corporatif', desc: 'Un levier pour les entreprises' },
   { href: '/activites', label: 'Activités', desc: 'Les disciplines proposées' },
-  { href: '/antalya-2026', label: 'Cap sur Antalya 2026', desc: 'Notre projet phare' },
 ];
 
 /** Liens principaux, affichés directement dans la barre. */

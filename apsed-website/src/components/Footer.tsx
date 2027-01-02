@@ -28,7 +28,6 @@ export default function Footer() {
             <li><Link href="/sport-corporatif" className="hover:text-white">Sport corporatif</Link></li>
             <li><Link href="/activites" className="hover:text-white">Activités</Link></li>
             <li><Link href="/evenements" className="hover:text-white">Projets & événements</Link></li>
-            <li><Link href="/antalya-2026" className="hover:text-white">Antalya 2026</Link></li>
           </ul>
         </div>
 
